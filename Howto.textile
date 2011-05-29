@@ -1,0 +1,37 @@
+Examples rule! See also *[[Docs]]*.
+
+*JS sample:*
+
+bc.. 	// Create a simple tips for all <a> elements
+	new FloatingTips('a'); // Title attribute will be used as tip.
+	
+	// A customized tip for all <span class="custom"> elements
+	new FloatingTips('span.custom', {
+	
+		// Content can also be a function of the target element!
+		content: function(e) { return 'I am ' + e.getSize().x + ' px wide! :)'; },
+		
+		position: 'bottom', // Bottom positioned
+		center: false,      // Place the tip aligned with target
+		arrowSize: 12,      // A bigger arrow!
+		
+	});
+
+p. *HTML code:*
+
+bc.. 	<a href="#" title="This is a tooltip">Simple tip</a>
+	
+	<span class="custom">Custom tip</span>
+
+p. *CSS tip styling:*
+
+bc.. 	.floating-tip {
+		background-color: black;
+		padding: 5px 15px;
+		color: #dddddd;
+		font-weight: bold;
+		font-size: 11px;
+		-moz-border-radius: 3px;
+		-webkit-border-radius: 3px;
+		border-radius: 3px;
+	}
