@@ -4,6 +4,6 @@ Go to "*MooTools Forge plugin page*":http://mootools.net/forge/p/floatingtips.
 
 !http://github.com/lorenzos/FloatingTips/raw/master/Graphics/logo.png!
 
-* "*Demo*":http://jsfiddle.net/yAWDT/2/
+* "*Demo*":http://jsfiddle.net/yAWDT/18/
 * *[[HowTo]]*
 * *[[Docs]]*
