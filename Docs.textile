@@ -8,7 +8,7 @@ h3. *Syntax and options:*
 
 bc.    var myTips = new FloatingTips(elements, options);
 
-* @elements@ (string or collection): Elements that will trigger floating tips; can an be a string selector or an element collection.
+* @elements@ _(string or collection)_: Elements that will trigger floating tips; can an be a string selector or an element collection.
 * @options@ (object): Initial options for the class.
 ** @position@: Tip position, can be "top", "right", "bottom" or "left" (default @"top"@).
 ** @center@: If the tip will be placed centered on the target element (default @TRUE@).
