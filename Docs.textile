@@ -1,4 +1,4 @@
-For an usage example see *[[HowTo]]* or a complete "*Demo*":http://jsfiddle.net/HL2wZ/10/.
+For an usage example see *[[HowTo]]* or a complete "*Demo*":http://jsfiddle.net/HL2wZ/11/.
 
 h2. FloatingTips
 
