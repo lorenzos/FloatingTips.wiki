@@ -61,3 +61,8 @@ bc.    var myDialog = new FloatingTips.Dialog(element, text, options);
 ** @showOn@: When to show the dialog, can be any event of the target element (default @"click"@).
 ** @hideOn@: When to hide the dialog, can be any event of the target element (default @"never"@).
 ** _(any other option from FloatingTips)_
+
+h3. *Methods:*
+
+* @popup()@: Manually show the dialog.
+* @dismiss()@: Hide the dialog.
