@@ -35,3 +35,20 @@ bc.. 	.floating-tip {
 		-webkit-border-radius: 3px;
 		border-radius: 3px;
 	}
+
+*JS sample for FloatingTips.Dialog:*
+
+bc.. 	// Create a simple dialog
+	new FloatingTips.Dialog($('myConfirmLink'), 'Are you sure?', {
+		buttons: {
+			'Yes': function(element, button) {
+				button.set('disabled', true);
+				window.location.href = element.getProperty('href');
+			},
+			'No': function(element, button, dialog) {
+				dialog.dismiss();
+				// Or this.dimiss();
+			}
+		}
+	});
+	
