@@ -66,3 +66,24 @@ h3. *Methods:*
 
 * @popup()@: Manually show the dialog.
 * @dismiss()@: Hide the dialog.
+
+h2. Elements
+
+h3. *Methods:*
+
+* @floatingTips(options)@: Creates a new instance of FloatingTips on elements.
+
+h2. Element
+
+h3. *Methods:*
+
+* @floatingTips(options)@: Creates a new instance of FloatingTips on the element.
+* @floatingTipsShow()@: Show the the tip on the element.
+* @floatingTipsHide()@: Hide the the tip on the element.
+* @floatingTipsToggle()@: Toggles the the tip on the element.
+
+h3. *Properties:*
+
+* @floatingTips@: Retrieves the instance of FloatingTips of the element.
+
+bc.    var myTips = $('myLink').get('floatingTips'); // Get instance
