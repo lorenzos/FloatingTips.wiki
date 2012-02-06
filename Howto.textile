@@ -51,4 +51,3 @@ bc.. 	// Create a simple dialog
 			}
 		}
 	});
-	
