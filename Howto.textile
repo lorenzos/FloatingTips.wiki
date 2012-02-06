@@ -36,7 +36,7 @@ bc.. 	.floating-tip {
 		border-radius: 3px;
 	}
 
-*JS sample for FloatingTips.Dialog:*
+p. *JS sample for FloatingTips.Dialog:*
 
 bc.. 	// Create a simple dialog
 	new FloatingTips.Dialog($('myConfirmLink'), 'Are you sure?', {
