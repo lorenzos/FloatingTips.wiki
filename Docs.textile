@@ -1,5 +1,7 @@
 For an usage example see *[[HowTo]]* or a complete "*Demo*":http://jsfiddle.net/yAWDT/176/.
 
+h2. FloatingTips
+
 h3. *Implements:*
 * Options
 * Events
@@ -9,7 +11,7 @@ h3. *Syntax and options:*
 bc.    var myTips = new FloatingTips(elements, options);
 
 * @elements@ _(string or collection)_: Elements that will trigger floating tips; can an be a string selector or an element collection.
-* @options@ (object): Initial options for the class.
+* @options@ _(object)_: Options for the class.
 ** @position@: Tip position, can be "top", "right", "bottom" or "left" (default @"top"@).
 ** @fixed@: If the tip should be placed in fixed position (default @FALSE@). This allows you to have tips on fixed elements, that do no scroll on page scrolling.
 ** @center@: If the tip will be placed centered on the target element (default @TRUE@).
@@ -22,8 +24,8 @@ bc.    var myTips = new FloatingTips(elements, options);
 ** @motion@: Distance in pixel that the tip will cover during in/out animation (default @6@).
 ** @motionOnShow@: If the tip will animate when showing (default @TRUE@).
 ** @motionOnHide@: If the tip will animate when hiding (default @TRUE@).
-** @showOn@: When to show the tip, can be any event of the target element, you can use @null@ to disable auto-show (default @"mouseenter"@).
-** @hideOn@: When to hide the tip, can be any event of the target element, you can use @null@ to disable auto-hide (default @"mouseleave"@).
+** @showOn@: When to show the tip, can be any event of the target element, use @null@ to disable auto-show (default @"mouseenter"@).
+** @hideOn@: When to hide the tip, can be any event of the target element, use @null@ to disable auto-hide (default @"mouseleave"@).
 ** @showDelay@: The delay the show event is fired (default @0@).
 ** @hideDelay@: The delay the hide event is fired (default @0@).
 ** @className@: The class name the tip container will get; necessary for styling (default @"floating-tip"@).
@@ -41,3 +43,21 @@ h3. *Methods:*
 * @detach(elements)@: Remove floating tips triggering from elements; can an be a string selector or an element collection.
 * @show(element)@: Manually show the tip on target @element@.
 * @hide(element)@: Manually hide the tip for @element@.
+
+h2. FloatingTips.Dialog
+
+h3. *Extends:*
+* FloatingTips
+
+h3. *Syntax and options:*
+
+bc.    var myDialog = new FloatingTips.Dialog(element, text, options);
+
+* @elements@ _(string or collection)_: Elements that will trigger floating tips; can an be a string selector or an element collection.
+* @text@ _(string)_: Dialog text.
+* @options@ _(object)_: Options for the class.
+** @buttons@: An object that represent the set of buttons displayed in the dialog. Use string keys for button label, and values to provide click callbacks in the form @function(element, button, self)@.
+** @buttonsClassName@: CSS class name for displayed @<button>@ elements, useful for styling.
+** @showOn@: When to show the dialog, can be any event of the target element (default @"click"@).
+** @hideOn@: When to hide the dialog, can be any event of the target element (default @"never"@).
+** _(any other option from FloatingTips)_
