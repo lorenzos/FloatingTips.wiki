@@ -4,6 +4,9 @@ Examples rule! See also *[[Docs]]*.
 
 bc.. 	// Create a simple tips for all <a> elements
 	new FloatingTips('a'); // Title attribute will be used as tip.
+
+        // Or, equivalent:
+        $$('a').floatingTips();
 	
 	// A customized tip for all <span class="custom"> elements
 	new FloatingTips('span.custom', {
