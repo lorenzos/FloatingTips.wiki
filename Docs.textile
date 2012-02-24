@@ -8,8 +8,8 @@ h3. *Implements:*
 
 h3. *Syntax and options:*
 
-bc.    var myTips = new FloatingTips(elements, options);
-   $$(elements).floatingTips(options); // Equivalent example
+bc. var myTips = new FloatingTips(elements, options);
+$$(elements).floatingTips(options); // Equivalent example
 
 * @elements@ _(string or collection)_: Elements that will trigger floating tips; can an be a string selector or an element collection.
 * @options@ _(object)_: Options for the class.
@@ -52,7 +52,7 @@ h3. *Extends:*
 
 h3. *Syntax and options:*
 
-bc.    var myDialog = new FloatingTips.Dialog(element, text, options);
+bc. var myDialog = new FloatingTips.Dialog(element, text, options);
 
 * @elements@ _(string or collection)_: Elements that will trigger floating tips; can an be a string selector or an element collection.
 * @text@ _(string)_: Dialog text.
